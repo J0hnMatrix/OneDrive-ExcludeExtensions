@@ -1,0 +1,6 @@
+*.cdb
+keybinds.cod24.kb
+s.1.0.cod24.*
+g.cod24*
+g.1.0*
+*.ushaderprecache
